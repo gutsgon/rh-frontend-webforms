@@ -1,0 +1,252 @@
+/* Estilo mínimo, sem dependência de CDN externo (fontes/ícones ficam a cargo do navegador). */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: #1c1b1f;
+    background-color: #fafafe;
+}
+
+a {
+    color: #0b57d0;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.85rem 1.5rem;
+    background-color: #0b57d0;
+    color: #fff;
+}
+
+.topbar .brand {
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.topbar .nav a {
+    color: #fff;
+    margin-left: 1.25rem;
+    padding-bottom: 2px;
+}
+
+.topbar .nav a:hover {
+    text-decoration: none;
+    opacity: 0.85;
+}
+
+.topbar .nav a.active {
+    font-weight: 700;
+    border-bottom: 2px solid #fff;
+}
+
+.content {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 1.5rem 1.25rem 3rem;
+}
+
+h1 {
+    font-size: 1.5rem;
+    margin: 0 0 1rem;
+}
+
+h2 {
+    font-size: 1.15rem;
+    margin: 1.75rem 0 0.75rem;
+}
+
+.header-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+}
+
+table.grid {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fff;
+}
+
+table.grid th,
+table.grid td {
+    text-align: left;
+    padding: 0.6rem 0.75rem;
+    border-bottom: 1px solid #e3e3e8;
+}
+
+table.grid th {
+    color: rgba(0, 0, 0, 0.6);
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.btn {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    border: 1px solid #0b57d0;
+    background-color: #0b57d0;
+    color: #fff;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+.btn:hover {
+    background-color: #0947ab;
+    text-decoration: none;
+}
+
+.btn-secondary {
+    background-color: #fff;
+    color: #0b57d0;
+}
+
+.btn-secondary:hover {
+    background-color: #eef3fd;
+}
+
+.btn-danger {
+    background-color: #fff;
+    color: #b3261e;
+    border-color: #b3261e;
+}
+
+.btn-danger:hover {
+    background-color: #fdecea;
+}
+
+.btn-link {
+    background: none;
+    border: none;
+    color: #0b57d0;
+    cursor: pointer;
+    padding: 0;
+    font-size: 0.9rem;
+    text-decoration: underline;
+}
+
+.status-pill {
+    display: inline-block;
+    padding: 0.2rem 0.65rem;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.status-ativo {
+    background-color: #d7f5dd;
+    color: #0b5a1c;
+}
+
+.status-inativo {
+    background-color: #f5d7d7;
+    color: #7a1414;
+}
+
+.form-field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+    margin-bottom: 1rem;
+    max-width: 420px;
+}
+
+.form-field label {
+    font-size: 0.85rem;
+    color: rgba(0, 0, 0, 0.7);
+}
+
+.form-field input[type="text"],
+.form-field input[type="number"],
+.form-field input[type="date"],
+.form-field select {
+    padding: 0.5rem 0.6rem;
+    border: 1px solid #c7c7cf;
+    border-radius: 4px;
+    font-size: 0.95rem;
+}
+
+.form-actions {
+    display: flex;
+    gap: 0.75rem;
+    margin-top: 1.25rem;
+}
+
+.info-card {
+    background-color: #fff;
+    border: 1px solid #e3e3e8;
+    border-radius: 8px;
+    padding: 1rem 1.25rem;
+    max-width: 480px;
+    margin-bottom: 1.5rem;
+}
+
+.info-card .linha {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.4rem 0;
+    border-bottom: 1px solid #f0f0f4;
+}
+
+.info-card .linha .rotulo {
+    color: rgba(0, 0, 0, 0.6);
+}
+
+.info-card .linha .valor {
+    font-weight: 600;
+}
+
+.mensagem-erro {
+    background-color: #fdecea;
+    color: #7a1414;
+    border: 1px solid #f5c6c6;
+    border-radius: 4px;
+    padding: 0.75rem 1rem;
+    margin-bottom: 1rem;
+}
+
+.mensagem-sucesso {
+    background-color: #e6f6ea;
+    color: #0b5a1c;
+    border: 1px solid #b7e4c2;
+    border-radius: 4px;
+    padding: 0.75rem 1rem;
+    margin-bottom: 1rem;
+}
+
+.vazio {
+    color: rgba(0, 0, 0, 0.6);
+}
+
+.stat-card {
+    display: inline-flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    background-color: #fff;
+    border: 1px solid #e3e3e8;
+    border-radius: 8px;
+    padding: 0.9rem 1.25rem;
+    margin-bottom: 1.5rem;
+}
+
+.stat-card .stat-label {
+    font-size: 0.85rem;
+    color: rgba(0, 0, 0, 0.6);
+}
+
+.stat-card .stat-value {
+    font-size: 1.6rem;
+    font-weight: 700;
+}

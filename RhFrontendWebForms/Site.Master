@@ -1,0 +1,26 @@
+<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site.Master.cs" Inherits="RhFrontendWebForms.SiteMaster" %>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head runat="server">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title><asp:ContentPlaceHolder ID="TitleContent" runat="server">RH - Gestão de Pessoal</asp:ContentPlaceHolder></title>
+    <link rel="stylesheet" type="text/css" href="~/Content/site.css" runat="server" />
+</head>
+<body>
+    <form id="form1" runat="server">
+        <header class="topbar">
+            <span class="brand">RH &ndash; Gestão de Pessoal</span>
+            <nav class="nav">
+                <asp:HyperLink ID="linkPrincipal" runat="server" NavigateUrl="~/Default.aspx">Principal</asp:HyperLink>
+                <asp:HyperLink ID="linkFuncionarios" runat="server" NavigateUrl="~/Funcionarios.aspx">Funcionários</asp:HyperLink>
+                <asp:HyperLink ID="linkFerias" runat="server" NavigateUrl="~/Ferias.aspx">Férias</asp:HyperLink>
+                <asp:HyperLink ID="linkRelatorio" runat="server" NavigateUrl="~/Relatorio.aspx">Relatório</asp:HyperLink>
+            </nav>
+        </header>
+        <main class="content">
+            <asp:ContentPlaceHolder ID="MainContent" runat="server" />
+        </main>
+    </form>
+</body>
+</html>
